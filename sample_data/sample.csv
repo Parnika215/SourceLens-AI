@@ -1,0 +1,6 @@
+Project,Technology,Purpose
+Traffic Management,Python,Backend processing
+Traffic Management,YOLOv8,Vehicle detection
+Traffic Management,OpenCV,Image processing
+Traffic Management,Tesseract OCR,Number plate recognition
+Traffic Management,Tkinter,User interface

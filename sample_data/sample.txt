@@ -1,0 +1,24 @@
+
+PROJECT: Smart Traffic Management System
+
+The Smart Traffic Management System is an
+AI-based project developed using Python.
+
+It uses OpenCV for image processing and YOLOv8
+for real-time vehicle detection.
+
+The system identifies emergency vehicles
+such as ambulances and fire trucks.
+
+When an emergency vehicle is detected,
+the system prioritizes its lane by changing
+the traffic signal.
+
+Tesseract OCR is used for extracting
+vehicle registration numbers.
+
+The graphical user interface is developed
+using Tkinter.
+
+The main objective is to reduce emergency
+vehicle waiting time and improve traffic flow.
