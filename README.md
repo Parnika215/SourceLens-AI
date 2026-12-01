@@ -48,36 +48,30 @@ Built using **Python, LangChain, ChromaDB, Streamlit, and Ollama**, SourceLens A
 
 ## 📁 Project Structure
 
-```text
-SourceLens-AI/
-│
-├── app.py
-├── config.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-│
-├── core/
-│   ├── __init__.py
-│   ├── loaders.py
-│   ├── processor.py
-│   ├── vector_store.py
-│   └── rag_pipeline.py
-│
-├── data/
-│   ├── uploads/
-│   └── chroma_db/
-│
-├── sample_data/
-│   ├── sample.txt
-│   └── sample.csv
-│
-└── Screenshots/
-    ├── S1.png
-    ├── S2.png
-    ├── S3.png
-    ├── S4.png
-    └── S5.png
+    SourceLens-AI/
+    ├── app.py
+    ├── config.py
+    ├── requirements.txt
+    ├── README.md
+    ├── .gitignore
+    ├── core/
+    │   ├── __init__.py
+    │   ├── loaders.py
+    │   ├── processor.py
+    │   ├── vector_store.py
+    │   └── rag_pipeline.py
+    ├── data/
+    │   ├── uploads/
+    │   └── chroma_db/
+    ├── sample_data/
+    │   ├── sample.txt
+    │   └── sample.csv
+    └── Screenshots/
+        ├── S1.png
+        ├── S2.png
+        ├── S3.png
+        ├── S4.png
+        └── S5.png
 ```
 
 ## ⚙️ Installation and Setup
